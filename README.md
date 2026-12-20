@@ -108,11 +108,19 @@ pnpm dev
 
 L'application est ensuite disponible sur [http://localhost:3000](http://localhost:3000).
 
-Autres commandes :
+Si ca ne marche pas ou plus :
 
 ```bash
-pnpm build   # build de production
-pnpm start   # lancement du build
+fnm env --use-on-cd --shell powershell | Out-String | Invoke-Expression
+fnm use 26
+npm -v
+```
+
+puis
+
+```bash
+npm install
+npm run dev
 ```
 
 ## Structure du projet
